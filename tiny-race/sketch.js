@@ -1,4 +1,5 @@
-let racerXs = [30, 30, 30, 30];
+
+let racerXs = [30, 30, 30, 30, 30];
 let startY = 50;
 let yStep = 60;
 let finishX = 560;
@@ -14,23 +15,23 @@ function draw() {
         let y = startY + yStep * i;
         if (racerXs[i] < finishX) {
             racerXs[i] += random(1, 3);
+            fill("white")
+        } else {
+            if (i = 0) {
+                fill("green")
+            } else {
+                fill("red")
+            }
         }
+
         circle(racerXs[i], y, 24);
 
-        if (racerXs[0] >= finishX) {
-            fill("green");
-        }
-
-        
-        if (racerXs[1] >= finishX) {
-            fill("red");
-        }
 
 
+        //A2 Adds a value taken from user input or an interaction
+        // Adds 0.03 if the right arrow key is pressed
         if (keyIsDown(RIGHT_ARROW)) {
-            racerXs[0] += 3
+            racerXs[0] += 0.03
         }
     }
-
-
 }
