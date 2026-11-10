@@ -17,7 +17,7 @@ function draw() {
             racerXs[i] += random(1, 3);
             fill("white")
         } else {
-            if (i = 0) {
+            if (i == 0) {
                 fill("green")
             } else {
                 fill("red")
@@ -25,8 +25,6 @@ function draw() {
         }
 
         circle(racerXs[i], y, 24);
-
-
 
         //A2 Adds a value taken from user input or an interaction
         // Adds 0.03 if the right arrow key is pressed
