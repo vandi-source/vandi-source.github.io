@@ -1,4 +1,74 @@
-iframe{
-width: 900px; 
-height: 900px;
+/*Css*/
+
+body {
+  background-color: rgb(75, 212, 34);
+}
+
+h1, h2, h3 {
+  color: black;
+  font-family: verdana;
+  font: size 100px;
+  text-shadow: 2px 2px white;
+  background-color: #20b251;
+  text-align: center;
+  border: solid;
+  border-color: #06712a;
+}
+
+ul, p, ol,{
+font-family: verdana;
+}
+
+.links {
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: row;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.link {
+  border: solid;
+  border-color: #06712a;
+  width: 200px;
+  text-align: center;
+  background-color: #20b251;
+}
+
+.img {
+  height: 200px;
+  width: 200px;
+  border: solid;
+  border-color: #06712a;
+}
+
+.intro {
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  flex-direction: row;
+}
+
+.card {
+  flex-direction: column;
+  display: flex;
+  width: 250px;
+  border: solid;
+  border-color: #06712a;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.websites {
+  display: flex;
+  flex-direction: column;
+}
+
+.website {
+  display: flex;
+  flex-direction: row;
+
 }
