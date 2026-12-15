@@ -1,3 +1,4 @@
+
 let canvasWidth = 900;
 let canvasHeight = 600;
 let personX = 0;
