@@ -62,18 +62,6 @@ font-family: verdana;
   flex-wrap: nowrap;
 }
 
-.websites {
-  display: flex;
-  flex-direction: column;
-}
-
-.website {
-  display: flex;
-  flex-direction: row;
-
-}
-
-.license{
-  font-family: italic;
-  font-color: lightgray;
+.info{
+  text-align: center;
 }
